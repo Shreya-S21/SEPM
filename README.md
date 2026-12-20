@@ -258,27 +258,24 @@ Password: user123
 
 ---
 
+
 ## 📸 Screenshots
 
 ### Login Page
-
-![Login Page](image-4.png)
+![Login Page](login%20page.png)
 
 ### Admin Dashboard
-
-![Admin Dashboard](image-3.png)
+![Admin Dashboard](Admin%20panel.png)
 
 ### Movie Selection
-
-![Movie Selection](image-2.png)
+![Movie Selection](User%20panel.png)
 
 ### Seat Booking Interface
+![Seat Booking](Seat%20Booking%20Window.png)
 
-![Seat Booking](image.png)
+### Booking Confirmation
+![Booking Confirmation](Booking%20Confirmed.png)
 
-![Seat Booking Confirmation](image-1.png)
-
----
 
 ## 🎯 Learning Outcomes
 
